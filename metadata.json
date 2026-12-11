@@ -1,0 +1,6 @@
+{
+  "name": "Nossa Loja",
+  "description": "E-commerce de moda autoral com alfaiataria contemporânea, tecidos nobres e atendimento próximo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
